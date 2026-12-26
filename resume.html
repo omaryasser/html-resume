@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Omar Morsi | Senior Software Engineer</title>
+    <title>Omar Morsi | Staff Software Engineer / Production Engineer (SRE)</title>
     <style>
         * {
             padding: 0;
@@ -42,6 +42,10 @@
         a {
             color: DarkBlue;
             text-decoration: underline;
+        }
+
+        .summary {
+            margin-top: 12px;
         }
 
         section {
@@ -148,6 +152,16 @@
         ul>li {
             margin-bottom: 5px;
         }
+
+        .job-subcontent {
+            margin-left: 20px;
+            margin-top: 3px;
+            list-style: disc outside;
+        }
+
+        .job-subcontent>li {
+            margin-bottom: 3px;
+        }
     </style>
 </head>
 
@@ -159,8 +173,7 @@
         </div>
         <div style="display: flex; flex-direction: column; justify-content: start; align-items: center;">
             <span style="font-size:xx-large;font-weight: bold;text-align: center;"> Omar Morsi</span>
-            <span style="font-size:medium;font-weight:lighter;text-align: center;">Senior Software
-                Engineer</span>
+            <span style="font-size:medium;font-weight:lighter;text-align: center;white-space: nowrap;">Staff Software Engineer / Production Engineer (SRE)</span>
         </div>
         <div class="contact" style="text-align: end;align-self:flex-end;">
             <a href="mailto:email@email.com">email@email.com</a>
@@ -172,25 +185,117 @@
         </div>
     </header>
 
+    <p class="summary">
+        Staff Software Engineer / Production Engineer (SRE) with 7+ years at Google and Meta, progressing from software
+        engineering in operating systems (ChromeOS), to reliability engineering for internal systems, to reliability
+        engineering for the cloud (GCP Serverless), to leading security for Meta's enterprise infrastructure.
+        A <b>generalist with deep expertise in building and running reliable infrastructure</b> at scale.
+    </p>
+
     <section>
         <h2>Experience</h2>
         <hr>
+
+        <div class="job-header">
+            <h2 class="job-company">Meta, Platform Security</h2>
+            <h2 class="job-title">Staff Production Engineer / SRE</h2>
+            <div class="job-metadata">
+                <h3 class="job-metadata-place">London, UK</h3>
+                <h3 class="job-metadata-date">(12/2024 - Present)</h3>
+            </div>
+        </div>
+        <ul class="job-content">
+            <li>
+                <b>Technical lead</b> of the production engineering team (8 engineers) securing Meta's enterprise
+                infrastructure: <b>tens of thousands of Linux and Windows servers</b> across bare metal, virtual machines,
+                and containers, hosting thousands of services.
+            </li>
+            <li>
+                <b>Led the technical direction of three roadmaps</b>: Vulnerability Management, System Access &amp; Core Security, and
+                Security Observability. Highlights delivered with the team:
+            </li>
+            <li>
+                <b>Vulnerability Management</b>
+                <ul class="job-subcontent">
+                    <li>
+                        <b>Cut remediation time for zero-day vulnerabilities from months to days</b> by
+                        designing and building an automated remediation system.
+                    </li>
+                    <li>
+                        <b>Automated patching across the fleet</b>: defined, measured, and reported on
+                        patch compliance, automated scheduling and rollout, and enabled server owners to patch on demand.
+                    </li>
+                    <li>
+                        Ensured <b>fleet-wide vulnerability scanning coverage</b>, with scanners frequently checking
+                        servers for new vulnerabilities.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <b>System Access &amp; Core Security</b>
+                <ul class="job-subcontent">
+                    <li>
+                        Enabled <b>safe AI agent access</b> from engineers' development environments to
+                        enterprise infrastructure, unlocking agentic troubleshooting and other workflows.
+                    </li>
+                    <li>
+                        <b>Migrated employee SSH access from keys to certificates</b> across the enterprise
+                        infrastructure, eliminating long-lived credentials.
+                    </li>
+                    <li>
+                        <b>Hardened the entire fleet</b> by enforcing high-security controls, including UEFI, Secure Boot,
+                        and protection against credential dumping.
+                    </li>
+                    <li>
+                        Delivered a <b>certificate issuance portal</b> for enterprise appliances.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <b>Security Observability</b>
+                <ul class="job-subcontent">
+                    <li>
+                        Established <b>fleet-wide telemetry and monitoring</b> of patch status, running software, installed
+                        packages, access logs, and access utilization.
+                    </li>
+                    <li>
+                        <b>Reduced lateral movement risk</b> by automatically detecting jump hosts through network
+                        monitoring and enforcing stricter controls on them.
+                    </li>
+                    <li>
+                        <b>Automated secret leak detection</b> by building the infrastructure log collection and the
+                        scanners that run on top of it.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <b>Established a culture of reliability engineering</b> across an org of 10 teams by introducing an
+                incident review process and training moderators to run it independently.
+            </li>
+            <li>
+                <b>Aligned 12+ teams</b> to deliver the vulnerability and access management work, and <b>mentored 10+
+                    engineers</b> ranging from junior to senior.
+            </li>
+            <li>Got <b>promoted</b> to Staff (IC6) in December 2025.</li>
+            <li><b>Skills Summary:</b> Technical Leadership, Mentoring, Infrastructure Security, Vulnerability
+                Management, Patching Automation, Secret &amp; Certificate Management, Access Management, Security
+                Observability, Linux, Windows, Chef, Kubernetes, KubeVirt, VMware, Virtual Machines, Containers, Python,
+                Hack (PHP).
+            </li>
+        </ul>
 
         <div class="job-header">
             <h2 class="job-company">Google, GCP Serverless</h2>
             <h2 class="job-title">Senior Software Engineer, SRE</h2>
             <div class="job-metadata">
                 <h3 class="job-metadata-place">London, UK</h3>
-                <h3 class="job-metadata-date">(06/2022 - Present)</h3>
+                <h3 class="job-metadata-date">(06/2022 - 11/2024)</h3>
             </div>
         </div>
         <ul class="job-content">
             <li>
-                Architected a system that <b>automatically troubleshoots XX% of Google incidents</b>, saving
-                more
-                than X
-                engineering hours daily across the company. Led
-                a cross-functional team of X engineers through the development process. Used Golang and SQL.
+                Architected a system that <b>automatically troubleshoots over 40% of Google incidents</b>, saving
+                &gt;50 engineering hours daily across the company. Led a cross-functional team of 5 engineers through the development process. Used Golang and SQL.
             </li>
             <li>
                 Designed and implemented a system that <b>structures, quantifies, correlates, and visualizes
@@ -199,7 +304,7 @@
                 cognitive strain. Used Kotlin, Java, and SQL.
             </li>
             <li>
-                Led a project to <b>migrate workloads handling X of queries per second</b> from
+                Led a project to <b>migrate workloads handling millions of queries per second</b> from
                 high-cost, purpose-specific machines to more
                 cost-effective alternatives.
             </li>
@@ -208,8 +313,8 @@
                 a successful project delivery.
             </li>
             <li>Got granted <b>"Go Readability"</b> for proficient Golang coding and active code reviews across
-                over X change lists.
-            <li>Handled over X incidents as part of the incident response team, which required in-depth
+                over 400 change lists.
+            <li>Handled over 50 incidents as part of the incident response team, which required in-depth
                 knowledge
                 of <b>App Engine, Cloud Functions, Cloud Run</b> (Kubernetes-like managed IaaS), VPCs, and their
                 dependencies.</li>
@@ -231,7 +336,7 @@
         <ul class="job-content">
             <li>
                 Designed and built <b>an internal probing framework</b> for Corporate Engineering teams. This
-                framework <b>saves engineers X workdays</b> for each new prober to be developed. Used
+                framework <b>saves engineers 20 workdays</b> for each new prober to be developed. Used
                 Java.
             </li>
             <li>
@@ -262,7 +367,7 @@
                     Cryptography support</b> through Chrome OS's Trusted Platform Module (TPM) (<a
                     href="https://chromium-review.googlesource.com/q/owner:omorsi@google.com">Link</a>). </li>
             <li>Migrated key permissions that were saved in Chrome profile preferences to a more secure
-                TPM-backed ChromeOS storage. The migration was <b>successfully executed for X of
+                TPM-backed ChromeOS storage. The migration was <b>successfully executed for millions of
                     users</b>.
             </li>
             <li>
